@@ -11,7 +11,7 @@
 <br>
 
 ## 🛠️ How to Use
-* **Install**: Add the script to your preferred manager (Tampermonkey, Violentmonkey, or Greasemonkey).
+* **Install**: Add the script to your preferred manager (Tampermonkey, Violentmonkey, ScriptCat or Greasemonkey).
 * **Live Toggling**: Use the following shortcuts to add/remove exceptions:
     * **`Alt + S`**: Toggle current **Site** (hostname).
     * **`Alt + D`**: Toggle current **Domain** (root).
